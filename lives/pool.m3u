@@ -22741,3 +22741,283 @@ https://i.mjh.nz/SamsungTVPlus/GBBD1100012JB.m3u8
 https://srs.iybtv.cn/video/YBTV11/index.m3u8
 #EXTINF:-1 group-title="卫视频道",山西卫视
 http://m3u8.channel.wsrtv.com.cn/cms/videos/nmip-media/channellive/channel7/playlist.m3u8
+#EXTINF:-1 group-title="其他",CCTV2
+http://112.46.85.60:8009/hls/502/index.m3u8
+#EXTINF:-1 group-title="其他",CCTV4
+https://play.kankanlive.com/live/1698234936258960.m3u8
+#EXTINF:-1 group-title="其他",CCTV8
+http://183.129.255.66:8480/hls/9/index.m3u8
+#EXTINF:-1 group-title="其他",CCTV9
+http://36.110.54.118:866/hls/10/index.m3u8
+#EXTINF:-1 group-title="其他",CCTV10
+https://play.kankanlive.com/live/1698423445959919.m3u8
+#EXTINF:-1 group-title="其他",CCTV12
+https://play.kankanlive.com/live/1698423511884917.m3u8
+#EXTINF:-1 group-title="其他",CCTV13
+https://play.kankanlive.com/live/1698423543275916.m3u8
+#EXTINF:-1 group-title="其他",CCTV14
+https://piccpndali.v.myalicdn.com/audio/cctv14_2.m3u8
+#EXTINF:-1 group-title="其他",CCTV15
+https://play.kankanlive.com/live/1698423607826914.m3u8
+#EXTINF:-1 group-title="其他",CCTV1综合
+http://2280.eu.org:1234/608807420
+#EXTINF:-1 group-title="其他",CCTV2财经
+http://www.frankgb.cn:4022/udp/239.49.8.50:9802
+#EXTINF:-1 group-title="其他",CCTV2财经
+http://2280.eu.org:1234/631780532
+#EXTINF:-1 group-title="其他",CCTV3综艺
+http://113.98.11.46:3000/624878271
+#EXTINF:-1 group-title="其他",CCTV3综艺
+http://www.ikerobot.com:1234/624878271
+#EXTINF:-1 group-title="其他",CCTV4中文国际
+http://2280.eu.org:1234/631780421
+#EXTINF:-1 group-title="其他",CCTV4中文国际
+http://222.213.105.65:7788/631780421
+#EXTINF:-1 group-title="其他",CCTV4欧洲
+http://222.213.105.65:7788/608807419
+#EXTINF:-1 group-title="其他",CCTV4美洲
+http://45.78.61.93:1234/608807416
+#EXTINF:-1 group-title="其他",CCTV5+体育赛事
+http://2280.eu.org:1234/641886773
+#EXTINF:-1 group-title="其他",CCTV5体育
+http://2280.eu.org:1234/641886683
+#EXTINF:-1 group-title="其他",CCTV6电影
+http://113.98.11.46:3000/624878396
+#EXTINF:-1 group-title="其他",CCTV7国防军事
+http://2280.eu.org:1234/673168121
+#EXTINF:-1 group-title="其他",CCTV7国防军事
+http://222.213.105.65:7788/673168121
+#EXTINF:-1 group-title="其他",CCTV8电视剧
+http://222.213.105.65:7788/624878356
+#EXTINF:-1 group-title="其他",CCTV9纪录
+http://113.98.11.46:3000/673168140
+#EXTINF:-1 group-title="其他",CCTV9纪录
+http://2280.eu.org:1234/673168140
+#EXTINF:-1 group-title="其他",CCTV10科教
+http://2280.eu.org:1234/624878405
+#EXTINF:-1 group-title="其他",CCTV10科教
+http://www.ikerobot.com:1234/624878405
+#EXTINF:-1 group-title="其他",CCTV11戏曲
+http://113.98.11.46:3000/667987558
+#EXTINF:-1 group-title="其他",CCTV11戏曲
+http://2280.eu.org:1234/667987558
+#EXTINF:-1 group-title="其他",CCTV12社会与法
+http://2280.eu.org:1234/673168185
+#EXTINF:-1 group-title="其他",CCTV12社会与法
+http://www.ikerobot.com:1234/673168185
+#EXTINF:-1 group-title="其他",CCTV13新闻
+http://2280.eu.org:1234/608807423
+#EXTINF:-1 group-title="其他",CCTV13新闻
+http://www.ikerobot.com:1234/608807423
+#EXTINF:-1 group-title="其他",CCTV14少儿
+http://113.98.11.46:3000/624878440
+#EXTINF:-1 group-title="其他",CCTV15音乐
+http://2280.eu.org:1234/673168223
+#EXTINF:-1 group-title="其他",CCTV17农业农村
+http://45.78.61.93:1234/673168256
+#EXTINF:-1 group-title="其他",CCTV-卫生健康
+http://107.150.60.122/live/wsjk.m3u8
+#EXTINF:-1 group-title="其他",CCTV-央视文化精品
+http://192.151.150.154/live/ysjp.m3u8
+#EXTINF:-1 group-title="其他",CCTV-女性时尚
+http://107.150.60.122/live/nxss.m3u8
+#EXTINF:-1 group-title="其他",CCTV-第一剧场
+http://198.204.228.26/live/dyjc.m3u8
+#EXTINF:-1 group-title="其他",CCTV-风云足球
+http://173.208.212.130:8181/720p/fyzq.m3u8
+#EXTINF:-1 group-title="其他",CCTV-高尔夫网球
+http://192.151.150.154/live/gefwq.m3u8
+#EXTINF:-1 group-title="其他",CCTV-高尔夫网球
+http://107.150.60.122/live/gefwq.m3u8
+#EXTINF:-1 group-title="其他",北京卫视
+http://113.98.11.46:3000/630287636
+#EXTINF:-1 group-title="其他",北京卫视
+http://222.213.105.65:7788/630287636
+#EXTINF:-1 group-title="其他",天津卫视
+http://183.129.255.66:8480/hls/42/index.m3u8
+#EXTINF:-1 group-title="其他",山东卫视
+http://192.151.150.154/live/sdwshd.m3u8
+#EXTINF:-1 group-title="其他",江苏卫视
+http://112.46.85.60:8009/hls/33/index.m3u8
+#EXTINF:-1 group-title="其他",江西卫视
+http://by4.nty.tv189.cn/live/tm-ysjxws-4000k.m3u8
+#EXTINF:-1 group-title="其他",河北卫视
+http://183.129.255.66:8480/hls/39/index.m3u8
+#EXTINF:-1 group-title="其他",河北卫视
+http://2280.eu.org:1234/962042070
+#EXTINF:-1 group-title="其他",河南卫视
+http://by4.nty.tv189.cn/live/tm-dxhenanws-4000k.m3u8
+#EXTINF:-1 group-title="其他",深圳卫视
+http://59.39.89.130:60901/tsfile/live/0125_11.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="其他",湖北卫视
+http://183.129.255.66:8480/hls/41/index.m3u8
+#EXTINF:-1 group-title="其他",湖南卫视
+http://satellitepull.cnr.cn/live/wx32hunws/playlist.m3u8
+#EXTINF:-1 group-title="其他",辽宁卫视
+http://by4.nty.tv189.cn/live/tm-dxlnws-4000k.m3u8
+#EXTINF:-1 group-title="其他",重庆卫视
+http://2280.eu.org:1234/738910914
+#EXTINF:-1 group-title="其他",重庆卫视
+http://113.98.11.46:3000/738910914
+#EXTINF:-1 group-title="其他",黑龙江卫视
+http://www.frankgb.cn:4022/udp/239.49.8.14:9426
+#EXTINF:-1 group-title="其他",三沙卫视
+http://113.98.11.46:3000/961023778
+#EXTINF:-1 group-title="其他",东南卫视
+http://192.151.150.154/live/dnwshd.m3u8
+#EXTINF:-1 group-title="其他",中国农林卫视
+http://www.ikerobot.com:1234/956904896
+#EXTINF:-1 group-title="其他",兵团卫视
+http://113.98.11.46:3000/956923145
+#EXTINF:-1 group-title="其他",大湾区卫视
+http://192.151.150.154/live/gdgj.m3u8
+#EXTINF:-1 group-title="其他",宁夏卫视
+http://222.213.105.65:7788/738910535
+#EXTINF:-1 group-title="其他",山西卫视
+http://38.75.136.137:98/gslb/dsdqpub/sxwshd.m3u8?auth=testpub
+#EXTINF:-1 group-title="其他",新疆卫视
+http://by4.nty.tv189.cn/live/tm-dxxjws-4000k.m3u8
+#EXTINF:-1 group-title="其他",海南卫视
+http://by4.nty.tv189.cn/live/tm-yshnws-4000k.m3u8
+#EXTINF:-1 group-title="其他",甘肃卫视
+http://198.204.228.26/live/gswshd.m3u8
+#EXTINF:-1 group-title="其他",陕西卫视
+http://38.75.136.137:98/gslb/dsdqpub/snwshd.m3u8?auth=testpub
+#EXTINF:-1 group-title="其他",青海卫视
+http://222.213.105.65:7788/947472506
+#EXTINF:-1 group-title="其他",青海卫视
+http://2280.eu.org:1234/947472506
+#EXTINF:-1 group-title="其他",NOW新闻台
+http://psyl11.dyndns.tv:35451/live/axdynowtream/fSlawNmh15/23.ts
+#EXTINF:-1 group-title="其他",中天新闻
+https://d2jc41c1shgcol.cloudfront.net/live/CtiNEWS1/playlist.m3u8
+#EXTINF:-1 group-title="其他",经典香港电影
+http://www.ikerobot.com:1234/625703337
+#EXTINF:-1 group-title="其他",CHC动作电影
+http://2280.eu.org:1234/644368714
+#EXTINF:-1 group-title="其他",周润发电影
+http://38.75.136.137:98/gslb/dsdqpub/lbzrf.m3u8?auth=testpub
+#EXTINF:-1 group-title="其他",抗战经典影片
+http://www.ikerobot.com:1234/617432318
+#EXTINF:-1 group-title="其他",新片放映厅
+http://2280.eu.org:1234/619495952
+#EXTINF:-1 group-title="其他",林正英影院
+http://198.204.228.26/live/lblzy.m3u8
+#EXTINF:-1 group-title="其他",优漫卡通
+http://107.150.60.122/live/ymkt.m3u8
+#EXTINF:-1 group-title="其他",北京卡酷少儿
+http://38.75.136.137:98/gslb/dsdqpub/btvkk.m3u8?auth=testpub
+#EXTINF:-1 group-title="其他",嘉佳卡通
+http://222.213.105.65:7788/614952364
+#EXTINF:-1 group-title="其他",海南广播电视总台少儿频道
+http://www.ikerobot.com:1234/962067523
+#EXTINF:-1 group-title="其他",经典动画大集合
+http://2280.eu.org:1234/629942219
+#EXTINF:-1 group-title="其他",JJ斗地主
+http://8.155.43.98:35455/huya/152698
+#EXTINF:-1 group-title="其他",JJ斗地主
+http://1.14.124.206:35455/huya/152698
+#EXTINF:-1 group-title="其他",体坛名栏汇
+http://www.ikerobot.com:1234/629943305
+#EXTINF:-1 group-title="其他",快乐垂钓
+http://www.ikerobot.com:1234/961930263
+#EXTINF:-1 group-title="其他",斯诺克
+http://1.14.124.206:35455/huya/31018325
+#EXTINF:-1 group-title="其他",武术世界
+http://222.213.105.65:7788/958475359
+#EXTINF:-1 group-title="其他",陕西体育休闲频道
+http://113.98.11.46:3000/956909356
+#EXTINF:-1 group-title="其他",飞镖专场
+http://1.14.124.206:35455/huya/30631766
+#EXTINF:-1 group-title="其他",熊猫频道2
+http://www.ikerobot.com:1234/608933640
+#EXTINF:-1 group-title="其他",熊猫频道3
+http://222.213.105.65:7788/608934619
+#EXTINF:-1 group-title="其他",NewKID4
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=888
+#EXTINF:-1 group-title="其他",熊猫频道4
+http://113.98.11.46:3000/608934721
+#EXTINF:-1 group-title="其他",熊猫频道5
+http://www.ikerobot.com:1234/608935104
+#EXTINF:-1 group-title="其他",熊猫频道6
+http://www.ikerobot.com:1234/608935797
+#EXTINF:-1 group-title="其他",熊猫频道8
+http://2280.eu.org:1234/609169287
+#EXTINF:-1 group-title="其他",熊猫频道9
+http://222.213.105.65:7788/609169226
+#EXTINF:-1 group-title="其他",熊猫频道10
+http://2280.eu.org:1234/609169285
+#EXTINF:-1 group-title="其他",Arirang
+https://amdlive-ch01-ctnd-com.akamaized.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8
+#EXTINF:-1 group-title="其他",CGTN
+http://113.98.11.46:3000/609017205
+#EXTINF:-1 group-title="其他",Home & Shopping
+https://s28.qtcdn.co.kr/media/liveM3U8/idx/518045142/enc/1860408350/playlist.m3u8
+#EXTINF:-1 group-title="其他",Lotte OneTV
+https://onetvhlslive.lotteimall.com/lotteonetvlive/lotteonetvlive.mp4.m3u8
+#EXTINF:-1 group-title="其他",上海新闻综合
+http://113.98.11.46:3000/651632657
+#EXTINF:-1 group-title="其他",上海第一财经
+http://www.ikerobot.com:1234/608780988
+#EXTINF:-1 group-title="其他",中国航天“逆袭”之路
+http://www.ikerobot.com:1234/713600957
+#EXTINF:-1 group-title="其他",公共新闻频道
+http://www.ikerobot.com:1234/626064693
+#EXTINF:-1 group-title="其他",南京教科频道
+http://113.98.11.46:3000/838153729
+#EXTINF:-1 group-title="其他",国学频道
+http://192.151.150.154/live/gxpd.m3u8
+#EXTINF:-1 group-title="其他",国学频道
+http://107.150.60.122/live/gxpd.m3u8
+#EXTINF:-1 group-title="其他",宜兴新闻综合
+http://www.ikerobot.com:1234/955227996
+#EXTINF:-1 group-title="其他",宿迁新闻综合
+http://222.213.105.65:7788/639731832
+#EXTINF:-1 group-title="其他",山东教育
+http://www.ikerobot.com:1234/609154353
+#EXTINF:-1 group-title="其他",最强综艺趴
+http://www.ikerobot.com:1234/629942228
+#EXTINF:-1 group-title="其他",江苏国际
+http://www.ikerobot.com:1234/626064674
+#EXTINF:-1 group-title="其他",江苏教育
+http://www.ikerobot.com:1234/628008321
+#EXTINF:-1 group-title="其他",泰州新闻综合
+http://113.98.11.46:3000/639731818
+#EXTINF:-1 group-title="其他",淮安新闻综合
+http://www.ikerobot.com:1234/639731826
+#EXTINF:-1 group-title="其他",溧水新闻综合
+http://www.ikerobot.com:1234/639737327
+#EXTINF:-1 group-title="其他",环球旅游
+http://www.ikerobot.com:1234/958475356
+#EXTINF:-1 group-title="其他",盐城新闻综合
+http://113.98.11.46:3000/639731825
+#EXTINF:-1 group-title="其他",财富天下
+http://www.ikerobot.com:1234/956923159
+#EXTINF:-1 group-title="其他",连云港新闻综合
+http://222.213.105.65:7788/639731715
+#EXTINF:-1 group-title="其他",镇江新闻综合
+http://222.213.105.65:7788/639731783
+#EXTINF:-1 group-title="其他",陕西新闻资讯频道
+http://222.213.105.65:7788/956909289
+#EXTINF:-1 group-title="其他",陕西秦腔频道
+http://www.ikerobot.com:1234/956909303
+#EXTINF:-1 group-title="其他",陕西都市青春频道
+http://2280.eu.org:1234/956909358
+#EXTINF:-1 group-title="其他",陕西银龄频道
+http://113.98.11.46:3000/956909362
+#EXTINF:-1 group-title="其他",海南广播电视总台文旅频道
+http://www.ikerobot.com:1234/962067526
+#EXTINF:-1 group-title="其他",海南广播电视总台社会与法频道
+http://2280.eu.org:1234/962045223
+#EXTINF:-1 group-title="其他",海南广播电视总台自贸频道
+http://www.ikerobot.com:1234/962045226
+#EXTINF:-1 group-title="Kids",Fujian Children's Channel
+http://ip1.xiaomidadi.cn:8004/pull/gxKimx73f16rgA4w/hls.m3u8
+#EXTINF:-1 group-title="Undefined",Fujian Straits TV
+http://ip1.xiaomidadi.cn:8004/pull/Jz1noGIw0vdIts18/hls.m3u8
+#EXTINF:-1 group-title="Entertainment",Hunan Entertainment Channel
+http://192.151.150.154/live/hnyl.m3u8
+#EXTINF:-1 group-title="Undefined",Xiamen Star TV China
+http://ip1.xiaomidadi.cn:8004/pull/7PXtTuHrH6KsOblC/hls.m3u8
+#EXTINF:-1 group-title="地方频道",重庆汽摩
+http://120.76.248.139/live/bfgd/4200000168.m3u8
